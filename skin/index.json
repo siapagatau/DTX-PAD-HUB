@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "repo": "dtx-pad-hub",
+  "updated": "2027-01-01",
+  "skins": [
+    {
+      "id": "skin-01",
+      "name": "Yamaha DTX-Multi 12 White Carbon Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-01/",
+      "files": {
+        "skin.json": {
+          "sha256": "ce0c299260b7ac7a2194589f85084d486067acf12d98c4ef52dcf165a9234148",
+          "size": 12273
+        },
+        "skin.svg": {
+          "sha256": "0fe3fec9af29de67806771b670ea8b7e720621646e8a87dc66bb4ec4b6c8f75c",
+          "size": 80383
+        },
+        "preview.svg": {
+          "sha256": "7b32ff707667ac9982a2f6201178937806b3641acc80c30de86481e0b47d04c4",
+          "size": 66897
+        }
+      }
+    },
+    {
+      "id": "skin-02",
+      "name": "Yamaha DTX-Multi 12 Red Carbon Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-02/",
+      "files": {
+        "skin.json": {
+          "sha256": "a54a5b4a9ba67e90ecceba1c67bef308015eed763f52c55ec992868b1cb8c4c9",
+          "size": 12271
+        },
+        "skin.svg": {
+          "sha256": "f0d13c3ac69229db49953be25bfae71e8ef1e6ce36ad8d1801aa6566648efba7",
+          "size": 47020
+        },
+        "preview.svg": {
+          "sha256": "7fccbd045757be0434ceb9cb85f3582ef8815258e6f6d531d24ba2f4aa3d040e",
+          "size": 33534
+        }
+      }
+    },
+    {
+      "id": "skin-03",
+      "name": "Yamaha DTX-Multi 12 Teal Carbon Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-03/",
+      "files": {
+        "skin.json": {
+          "sha256": "388f0857ff15f69dd4625f067dccf84bc2e997a6ffe405fb97257e4b64dc6837",
+          "size": 12272
+        },
+        "skin.svg": {
+          "sha256": "c6e7bedcad95877cbf8d36de0d302ca246aa64b47bbc89f0e267e9dd039dc013",
+          "size": 47029
+        },
+        "preview.svg": {
+          "sha256": "0d6bf0f57d5a0abb9d379c723d12e0dae7c7c353117fc2c70375977bf3d343ae",
+          "size": 33543
+        }
+      }
+    },
+    {
+      "id": "skin-04",
+      "name": "Yamaha DTX-Multi 12 Black Carbon Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-04/",
+      "files": {
+        "skin.json": {
+          "sha256": "d75ecd7e4cc9e28a1dae4ec56fd613d23ef7a69d298f2debc9ebc0a65f482b03",
+          "size": 12273
+        },
+        "skin.svg": {
+          "sha256": "b3b894a7e72a229373afe16ed6200f3af6b7f39173877ed9f8a942803f538edc",
+          "size": 47030
+        },
+        "preview.svg": {
+          "sha256": "d09529f1b22b0512b5df8417589fbfb43a3111defbaef91e4bb18735d13fca2e",
+          "size": 33544
+        }
+      }
+    },
+    {
+      "id": "skin-05",
+      "name": "Yamaha DTX-Multi 12 Purple Carbon Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-05/",
+      "files": {
+        "skin.json": {
+          "sha256": "db384c044b328e3f2b383b76bc6aebf5fa38e2072d0a548177c31136196bc494",
+          "size": 12274
+        },
+        "skin.svg": {
+          "sha256": "44e12f5a0004fd0100395397d99e3335bafb4932f046a200cff9e3f9eb4043a7",
+          "size": 47031
+        },
+        "preview.svg": {
+          "sha256": "3bf8a25645d00b440dd1267b1b215a74f219be3237c73ef98a325351663c3336",
+          "size": 33545
+        }
+      }
+    },
+    {
+      "id": "skin-06",
+      "name": "Yamaha DTX-Multi 12 Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-06/",
+      "files": {
+        "skin.json": {
+          "sha256": "898b6bbe85090a4a59a57d7d9859a99bb0c287f152c62fda9cf9fe910c1ccd5e",
+          "size": 12260
+        },
+        "skin.svg": {
+          "sha256": "0658375ca7f35a24a33e2100d626b286efee214eda3e61153a4a3bcd79e0996d",
+          "size": 41073
+        },
+        "preview.svg": {
+          "sha256": "df23d338628730e6ca6a9a5e5000e138e4a728f0079b3ade511c1e782543bf82",
+          "size": 27587
+        }
+      }
+    },
+    {
+      "id": "skin-07",
+      "name": "Yamaha DTX-Multi 12 Black Original Tall Pad",
+      "version": "5.1",
+      "author": "DTX Skin Project",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "skin-07/",
+      "files": {
+        "skin.json": {
+          "sha256": "a3c001fe9f24b151b3c9d6ac62b1d2ad180a1c49aeee52c06d19e3c045298175",
+          "size": 12275
+        },
+        "skin.svg": {
+          "sha256": "e47add5ccc734a420c5f9d42240e28e2e6135f207bac503dea73cbdaa71ee862",
+          "size": 36614
+        },
+        "preview.svg": {
+          "sha256": "aeac728ede5817297089886e2305d40c7b0acf3ec92884d4b27efb37e80e2479",
+          "size": 23128
+        }
+      }
+    },
+    {
+      "id": "skin-08",
+      "name": "Ashley DME-705 Tall Pad",
+      "version": "5.3",
+      "author": "DTX Skin Project",
+      "padMin": 9,
+      "padMax": 9,
+      "path": "skin-08/",
+      "files": {
+        "skin.json": {
+          "sha256": "560be83e937e9feba8a16ea3883293e01bcb323922551d16fdf799a621768b9d",
+          "size": 11741
+        },
+        "skin.svg": {
+          "sha256": "0c3f017c8ebf6da0b6c4103f9e7bb6f5e27145119766028b83fdce2b89976a2e",
+          "size": 62662
+        },
+        "preview.svg": {
+          "sha256": "38b6f186fc487bde8a3332210ec58e7483fa3538761306920d67431a5d851a31",
+          "size": 46216
+        }
+      }
+    },
+    {
+      "id": "pokemon-bulbasaur",
+      "event": true,
+      "name": "Pokémon Bulbasaur Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-bulbasaur/",
+      "files": {
+        "skin.json": {
+          "sha256": "bab6112041652199f018f672657b36ddecc2397cb2aba1e699fe148ca4042415",
+          "size": 12312
+        },
+        "skin.svg": {
+          "sha256": "3380f66fa7f074885b51fa67ab6b618a06419d05846b5048dd2eee80f3fa5510",
+          "size": 108616
+        },
+        "preview.svg": {
+          "sha256": "ac508d8e5c115238bbfd01df797ef2860dca0732e40a71b1b02cd26a3bd73387",
+          "size": 95130
+        }
+      }
+    },
+    {
+      "id": "pokemon-charmander",
+      "event": true,
+      "name": "Pokémon Charmander Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-charmander/",
+      "files": {
+        "skin.json": {
+          "sha256": "5064b7e82a7c7ac96ff13f6fa7eef00cfa5206d98ab025f31be828621e424ac0",
+          "size": 12313
+        },
+        "skin.svg": {
+          "sha256": "024f2a8538efa3cdcd33630131904a78465752e211c7d0d474668e4f4f26333a",
+          "size": 109321
+        },
+        "preview.svg": {
+          "sha256": "4d6ca619afaa9f60e8aa1eca4273d530103103d809f38a7f883c075ecf7afefb",
+          "size": 95835
+        }
+      }
+    },
+    {
+      "id": "pokemon-mewtwo",
+      "event": true,
+      "name": "Pokémon Mewtwo Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-mewtwo/",
+      "files": {
+        "skin.json": {
+          "sha256": "6590ff2a264c8cfe6cfd38f0e032ad93cd8bc3c5e53bb67adea5f394e2dffc82",
+          "size": 12309
+        },
+        "skin.svg": {
+          "sha256": "39e9d1bdfe90587f13193523374ce10357254d16c910f2d7d38a9c1421da60b8",
+          "size": 147702
+        },
+        "preview.svg": {
+          "sha256": "2ccc7e1061b708c57050f663f64fa5a3fa9b7081f6cd5f7a5bcc2a367f3489a7",
+          "size": 134216
+        }
+      }
+    },
+    {
+      "id": "pokemon-pikachu",
+      "event": true,
+      "name": "Pokémon Pikachu Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-pikachu/",
+      "files": {
+        "skin.json": {
+          "sha256": "f9077711bacacb214e3977048e45a7833477645cb736d9ebf09a86ff97745747",
+          "size": 12310
+        },
+        "skin.svg": {
+          "sha256": "0d1365e5e3ee04cddc9236bad67cd824be189696e4b613ab4500f8392a752348",
+          "size": 77265
+        },
+        "preview.svg": {
+          "sha256": "4558538df6a6c9878f5347d5fb0cd52d5b6f84e1be037e5e3f83fdd16233bb13",
+          "size": 63779
+        }
+      }
+    },
+    {
+      "id": "pokemon-psyduck",
+      "event": true,
+      "name": "Pokémon Psyduck Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-psyduck/",
+      "files": {
+        "skin.json": {
+          "sha256": "f2ca1654578f59e1e8d54de8dad7b325f6b58651d00b0c8ec68eb045e99b335c",
+          "size": 12310
+        },
+        "skin.svg": {
+          "sha256": "1d319d6494c500c0f65669da6e37cc228eedc47c7cd1227e1e7142718c0e0320",
+          "size": 65471
+        },
+        "preview.svg": {
+          "sha256": "6638fcf391378fd7376c37fe3061e2dc06f09bc808f6f30fcb418b967e4a13ef",
+          "size": 51985
+        }
+      }
+    },
+    {
+      "id": "pokemon-snorlax",
+      "event": true,
+      "name": "Pokémon Snorlax Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-snorlax/",
+      "files": {
+        "skin.json": {
+          "sha256": "4535ad803120118f93d270cce628d28a189d122415de707cb5f72cfe33997d0e",
+          "size": 12310
+        },
+        "skin.svg": {
+          "sha256": "512434a5165240d119c6582dcaa46447b38126d99ab88663c64d08d4401f1368",
+          "size": 107364
+        },
+        "preview.svg": {
+          "sha256": "4c57537c62aea777affa78ab85d4d1447c8bd2b43d4559010ec3971d8260a589",
+          "size": 93878
+        }
+      }
+    },
+    {
+      "id": "pokemon-squirtle",
+      "event": true,
+      "name": "Pokémon Squirtle Edition",
+      "version": "5.2",
+      "author": "DTX Skin Project (art: Pokemon, (c) Nintendo / Creatures / GAME FREAK)",
+      "padMin": 12,
+      "padMax": 12,
+      "path": "pokemon-squirtle/",
+      "files": {
+        "skin.json": {
+          "sha256": "aa144d13b1d48ead9d20fcc961f31c30a66d16eb02b4aefc7c6e5dc740de85e0",
+          "size": 12311
+        },
+        "skin.svg": {
+          "sha256": "f7c02559b45f76764aac4486d8816c2f1a7e095289ffdd8612c15615d6a04f98",
+          "size": 89647
+        },
+        "preview.svg": {
+          "sha256": "cb276e0cae37fa367b1316cdec1626d4cdd49913e75e396a95ea2e3fe1773748",
+          "size": 76161
+        }
+      }
+    }
+  ]
+}

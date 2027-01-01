@@ -1,0 +1,7 @@
+# sha256 skin diperiksa aplikasi: git tidak boleh mengubah isinya
+skin/** -text
+*.kitdtxkdg binary
+*.zip binary
+*.wav binary
+*.png binary
+*.jpg binary

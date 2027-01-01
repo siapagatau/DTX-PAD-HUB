@@ -1,0 +1,65 @@
+{
+  "format": "dtx-kit",
+  "version": 1,
+  "id": "contoh",
+  "name": "Contoh Kit 4 Pad",
+  "author": "DTX",
+  "aspect": 2.2,
+  "background": "bg.jpg",
+  "bgOpacity": 1.0,
+  "padOpacity": 1.0,
+  "pads": [
+    {
+      "id": 1,
+      "cx": 0.3,
+      "cy": 0.6,
+      "size": 0.46,
+      "image": "kick.png",
+      "sound": "pad1.wav",
+      "volume": 1.0,
+      "tune": 0.0,
+      "loop": false,
+      "choke": true,
+      "bass": true
+    },
+    {
+      "id": 2,
+      "cx": 0.5,
+      "cy": 0.48,
+      "size": 0.42,
+      "image": "snare.png",
+      "sound": "pad2.wav",
+      "volume": 1.0,
+      "tune": 0.0,
+      "loop": false,
+      "choke": true,
+      "bass": false
+    },
+    {
+      "id": 3,
+      "cx": 0.72,
+      "cy": 0.3,
+      "size": 0.33,
+      "image": "hihat.png",
+      "sound": "pad3.wav",
+      "volume": 1.0,
+      "tune": 0.0,
+      "loop": false,
+      "choke": true,
+      "bass": false
+    },
+    {
+      "id": 4,
+      "cx": 0.78,
+      "cy": 0.68,
+      "size": 0.3,
+      "image": "tom.png",
+      "sound": "pad4.wav",
+      "volume": 1.0,
+      "tune": 0.0,
+      "loop": false,
+      "choke": true,
+      "bass": false
+    }
+  ]
+}
